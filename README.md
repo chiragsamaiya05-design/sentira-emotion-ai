@@ -226,6 +226,5 @@ Sentira provides machine-learning predictions based on text patterns. It does no
 
 <p align="center">
   Built with Python, TensorFlow, and FastAPI.
-  <br>
-  <a href="https://github.com/chiragsamaiya05-design/Sentira">Back to repository ↑</a>
+  
 </p>
